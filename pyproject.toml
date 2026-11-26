@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "time-series-anomaly-detector"
+version = "0.1.0"
+description = "A lightweight CLI that flags statistically unlikely rows in a numeric time\u2011series CSV file using rolling z\u2011scores."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+
+[project.scripts]
+"time-series-anomaly-detector" = "time_series_anomaly_detector:main"
+
+[project.urls]
+Repository = "https://github.com/ScobieWorks/time-series-anomaly-detector"
+
+[tool.setuptools]
+py-modules = ["time_series_anomaly_detector"]
